@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Resources | LETsLEARN</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .resource-list {
+            padding: 5rem 10%;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .resource-item {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .resource-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-right: 2rem;
+        }
+
+        .resource-text {
+            flex: 1;
+        }
+
+        .download-btn {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">LET's<span>LEARN</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="background: var(--primary-color); padding: 4rem 10%; text-align: center; color: white;">
+        <h1 style="color: var(--secondary-color);">Free Study Resources</h1>
+        <p>Boost your learning with our curated collection of guides, templates, and ebooks.</p>
+    </div>
+
+    <main>
+        <div class="resource-list">
+            <div class="resource-item">
+                <div class="resource-text">
+                    <h3>Beginner's Guide to Web Development</h3>
+                    <p>A comprehensive PDF covering HTML, CSS, and basic JavaScript principles.</p>
+                </div>
+                <a href="#" class="download-btn">Download PDF</a>
+            </div>
+
+            <div class="resource-item">
+                <div class="resource-text">
+                    <h3>UI Design Checklist 2025</h3>
+                    <p>Ensure your designs follow the latest UX trends and accessibility standards.</p>
+                </div>
+                <a href="#" class="download-btn">Download PDF</a>
+            </div>
+
+            <div class="resource-item">
+                <div class="resource-text">
+                    <h3>Data Science Cheat Sheets</h3>
+                    <p>Quick reference guides for Python libraries like Pandas, NumPy, and Matplotlib.</p>
+                </div>
+                <a href="#" class="download-btn">Download ZIP</a>
+            </div>
+
+            <div class="resource-item">
+                <div class="resource-text">
+                    <h3>Business Strategy Template</h3>
+                    <p>A professional template to help you plan your digital marketing campaigns.</p>
+                </div>
+                <a href="#" class="download-btn">Download DOCX</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div style="text-align: center; margin-bottom: 2rem; color: #fff;">
+            <p><strong>Location:</strong> Dansoman-Agege, Accra, Ghana</p>
+            <p><strong>Email:</strong> maxwellpolley00@gmail.com</p>
+            <p><strong>Call Us:</strong> +233 (0) 20 205 3505</p>
+        </div>
+        <div class="copy">
+            <p>&copy; 2025 LET'sLEARN Educational Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

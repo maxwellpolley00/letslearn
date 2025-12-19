@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Courses | LETsLEARN</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            padding: 5rem 10%;
+        }
+
+        .course-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-img {
+            height: 200px;
+            background: #ddd;
+        }
+
+        .course-info {
+            padding: 2rem;
+        }
+
+        .course-info h3 {
+            margin-bottom: 0.8rem;
+        }
+
+        .course-info p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">LET's<span>LEARN</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="background: var(--primary-color); padding: 4rem 10%; text-align: center; color: white;">
+        <h1 style="color: var(--secondary-color);">Our Popular Courses</h1>
+        <p>Master new skills with our comprehensive, project-based courses.</p>
+    </div>
+
+    <main>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-img" style="background: url('course_webdev_1766101365562.png') center/cover;"></div>
+                <div class="course-info">
+                    <h3>Web Development Masterclass</h3>
+                    <p>Learn HTML, CSS, and JavaScript from scratch to build professional websites.</p>
+                    <div class="course-meta">
+                        <span class="price">Gh¢ 450.00</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem;">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img" style="background: url('course_uiux.jpg') center/cover;"></div>
+                <div class="course-info">
+                    <h3>UI/UX Design Essentials</h3>
+                    <p>Master Figma and design principles to create stunning user interfaces.</p>
+                    <div class="course-meta">
+                        <span class="price">Gh¢ 380.00</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem;">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img" style="background: url('course_datascience.jpg') center/cover;"></div>
+                <div class="course-info">
+                    <h3>Data Science with Python</h3>
+                    <p>Analyze data and build machine learning models with the most popular language.</p>
+                    <div class="course-meta">
+                        <span class="price">Gh¢ 550.00</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem;">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img" style="background: url('course_marketing.jpg') center/cover;"></div>
+                <div class="course-info">
+                    <h3>Digital Marketing Strategy</h3>
+                    <p>Grow your business with SEO, Content Marketing, and Social Media strategies.</p>
+                    <div class="course-meta">
+                        <span class="price">Gh¢ 320.00</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem;">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div style="text-align: center; margin-bottom: 2rem; color: #fff;">
+            <p><strong>Location:</strong> Dansoman-Agege, Accra, Ghana</p>
+            <p><strong>Email:</strong> maxwellpolley00@gmail.com</p>
+            <p><strong>Call Us:</strong> +233 (0) 20 205 3505</p>
+        </div>
+        <div class="copy">
+            <p>&copy; 2025 LET'sLEARN Educational Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
